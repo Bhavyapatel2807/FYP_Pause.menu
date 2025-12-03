@@ -1,0 +1,181 @@
+[gd_scene load_steps=10 format=3 uid="uid://bdq2us6n1n70p"]
+
+[ext_resource type="Texture2D" uid="uid://b6xkeb5nlfxg0" path="res://Gemini_Generated_Image_tbab8mtbab8mtbab.png" id="1_45vjg"]
+[ext_resource type="Texture2D" uid="uid://duvt5rlpn301a" path="res://cropped_circle_image (3).png" id="2_8u653"]
+[ext_resource type="Script" uid="uid://ceevb0ruhl056" path="res://v_box_container.gd" id="2_aq7p1"]
+[ext_resource type="FontFile" uid="uid://djyffx5wo6hkf" path="res://Top Secret Stamp.ttf" id="4_bwtow"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_aq7p1"]
+texture = ExtResource("1_45vjg")
+modulate_color = Color(0.303233, 0.303233, 0.303233, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_45vjg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_45vjg"]
+bg_color = Color(0.935561, 0.824032, 0.351879, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.866667, 0.709804, 0.396078, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 10
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_aq7p1"]
+bg_color = Color(0.998137, 0.921251, 0.715158, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.866667, 0.709804, 0.396078, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 10
+shadow_offset = Vector2(0, 5)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6eyaj"]
+bg_color = Color(0.987643, 0.921731, 0.688427, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.866667, 0.709804, 0.396078, 1)
+corner_radius_top_left = 50
+corner_radius_top_right = 50
+corner_radius_bottom_right = 50
+corner_radius_bottom_left = 50
+shadow_size = 10
+shadow_offset = Vector2(0, 5)
+
+[node name="Pause" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="."]
+modulate = Color(0.537011, 0.537011, 0.537011, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_aq7p1")
+
+[node name="CroppedCircleImage(3)" type="Sprite2D" parent="."]
+position = Vector2(120, 120)
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("2_8u653")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_top = -268.0
+offset_right = 448.0
+offset_bottom = 32.0
+grow_vertical = 0
+scale = Vector2(0.720001, 0.720001)
+theme_override_constants/separation = 15
+script = ExtResource("2_aq7p1")
+
+[node name="Button" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+theme_override_constants/h_separation = 0
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("4_bwtow")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/focus = SubResource("StyleBoxEmpty_45vjg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_45vjg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_aq7p1")
+theme_override_styles/normal = SubResource("StyleBoxFlat_6eyaj")
+text = "RESUME"
+
+[node name="Button2" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+theme_override_constants/h_separation = 0
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("4_bwtow")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/focus = SubResource("StyleBoxEmpty_45vjg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_45vjg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_aq7p1")
+theme_override_styles/normal = SubResource("StyleBoxFlat_6eyaj")
+text = "OPTIONS"
+
+[node name="Button3" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+theme_override_constants/h_separation = 0
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("4_bwtow")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/focus = SubResource("StyleBoxEmpty_45vjg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_45vjg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_aq7p1")
+theme_override_styles/normal = SubResource("StyleBoxFlat_6eyaj")
+text = "ITEMS"
+
+[node name="Button4" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+theme_override_constants/h_separation = 0
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("4_bwtow")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/focus = SubResource("StyleBoxEmpty_45vjg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_45vjg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_aq7p1")
+theme_override_styles/normal = SubResource("StyleBoxFlat_6eyaj")
+text = "QUIT"
+
+[node name="Button5" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/font_hover_pressed_color = Color(0, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0, 0, 1)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 1
+theme_override_constants/h_separation = 0
+theme_override_constants/line_spacing = 0
+theme_override_fonts/font = ExtResource("4_bwtow")
+theme_override_font_sizes/font_size = 25
+theme_override_styles/focus = SubResource("StyleBoxEmpty_45vjg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_45vjg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_aq7p1")
+theme_override_styles/normal = SubResource("StyleBoxFlat_6eyaj")
+text = "EXIT GAME"
